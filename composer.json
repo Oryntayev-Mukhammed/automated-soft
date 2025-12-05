@@ -25,6 +25,11 @@
             "App\\": "app/",
             "Modules\\User\\": "Modules/User/app/",
             "Modules\\Base\\": "Modules/Base/app/",
+            "Modules\\Core\\": "Modules/Core/app/",
+            "Modules\\Front\\": "Modules/Front/app/",
+            "Modules\\Content\\": "Modules/Content/app/",
+            "Modules\\Auth\\": "Modules/Auth/app/",
+            "Modules\\Billing\\": "Modules/Billing/app/",
             "Database\\Factories\\": "database/factories/",
             "Database\\Seeders\\": "database/seeders/"
         }
